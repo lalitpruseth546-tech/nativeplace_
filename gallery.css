@@ -1,0 +1,398 @@
+/* ABOUT PAGE SECTIONS */
+
+body{
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background: #a87b7b;
+
+    color: #333;
+
+    margin: 0;
+    padding: 0;
+
+}
+h2 {
+
+    color: #222;
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+p {
+
+    line-height: 1.9;
+    margin-bottom: 18px;
+    color: #555;
+    font-size: 17px;
+    text-align: center;
+}
+
+h3 {
+
+    color: #eb0b0be2;
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.history-image {
+
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+
+}
+
+.history-image img {
+
+    width: 70%;
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+}
+
+.history-image {
+
+    display: flex;
+    justify-content: center;
+
+    margin: 30px 0;
+
+}
+
+.history-image img {
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+
+}
+
+.history-img {
+
+    width: 500px;
+    height: 320px;
+
+    border-radius: 25px;
+
+    border: 4px solid white;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+    transition: 0.5s;
+
+    object-fit: cover;
+
+}
+
+.history-img:hover {
+
+    transform: scale(1.05);
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+
+}
+
+.chauhan dynasty-img {
+
+    padding: 8px;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    backdrop-filter: blur(10px);
+
+}
+
+.chauhan dynasty-img {
+
+    width: 500px;
+    height: 320px;
+
+    border-radius: 25px;
+
+    border: 4px solid white;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+    transition: 0.5s;
+
+    object-fit: cover;
+
+}
+
+.chauhan dynasty-img:hover {
+
+    transform: scale(1.05);
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+
+}
+
+.chauhan dynasty-img {
+
+    padding: 8px;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    backdrop-filter: blur(10px);
+
+}
+
+nav {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+
+}
+
+.chauhan-img {
+
+    width: 500px;
+    height: 320px;
+
+    border-radius: 25px;
+
+    border: 4px solid white;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+    transition: 0.5s;
+
+    object-fit: cover;
+
+}
+
+.chauhan-img:hover {
+
+    transform: scale(1.05);
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+
+}
+
+.chauhan-img {
+
+    padding: 8px;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    backdrop-filter: blur(10px);
+
+}
+
+.nav-links {
+
+    display: flex;
+    gap: 30px;
+
+    list-style: none;
+
+}
+
+.nav-links a {
+
+    text-decoration: none;
+    color: white;
+
+    transition: 0.3s;
+
+}
+
+.nav-links a:hover {
+
+    color: #ffd166;
+
+}
+
+.logo {
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    font-size: 28px;
+    font-weight: 700;
+
+    color: white;
+
+}
+
+.logo img {
+
+    width: 55px;
+    height: 55px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+}
+
+.sub-hero {
+
+    height: 70vh;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)),
+
+        url("../assets/sambalpur.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.sub-overlay {
+
+    width: 85%;
+    height: 55vh;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.sub-content {
+
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    color: white;
+
+}
+
+.sub-content h1 {
+
+    font-size: 70px;
+    margin-bottom: 20px;
+
+}
+
+.sub-content p {
+
+    font-size: 22px;
+
+}
+
+
+.place-section:hover {
+
+    transform: translateY(-8px);
+
+}
+
+.place-image {
+
+    overflow: hidden;
+    border-radius: 20px;
+
+}
+
+.place-image img {
+
+    transition: 0.5s;
+
+}
+
+.place-image:hover img {
+
+    transform: scale(1.08);
+
+}
+
+.about-section {
+    padding: 80px 10% 40px;
+}
+
+.place-section {
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    transition: 0.4s;
+}
+
+.place-section.reverse {
+    flex-direction: row-reverse;
+}
+
+.history-section {
+    padding: 80px 10% 40px;
+    display f
+}
+
+.place-image img {
+    width: 100%;
+    border-radius: 20px;
+    height: 350px;
+    object-fit: cover;
+
+}
+
+.place-content {
+    flex: 1;
+}
+
+.place-content h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.place-content p {
+    line-height: 1.9;
+    margin-bottom: 18px;
+    color: #555;
+    font-size: 17px;
+}
+
+@media(max-width:768px) {
+
+    .place-section {
+        padding: 50px 5%;
+        gap: 30px;
+    }
+
+    .place-image img {
+        height: 250px;
+    }
+
+    .place-content h2 {
+        font-size: 28px;
+    }
+
+}

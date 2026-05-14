@@ -1,0 +1,214 @@
+/* ABOUT PAGE SECTIONS */
+
+nav {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+
+}
+
+.nav-links {
+
+    display: flex;
+    gap: 30px;
+
+    list-style: none;
+
+}
+
+.nav-links a {
+
+    text-decoration: none;
+    color: white;
+
+    transition: 0.3s;
+
+}
+
+.nav-links a:hover {
+
+    color: #ffd166;
+
+}
+.logo {
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    font-size: 28px;
+    font-weight: 700;
+
+    color: white;
+
+}
+
+.logo img {
+
+    width: 55px;
+    height: 55px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+}
+.sub-hero {
+
+    height: 70vh;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)),
+
+        url("../assets/sambalpur.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.sub-overlay {
+
+    width: 85%;
+    height: 55vh;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.sub-content {
+
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    color: white;
+
+}
+
+.sub-content h1 {
+
+    font-size: 70px;
+    margin-bottom: 20px;
+
+}
+
+.sub-content p {
+
+    font-size: 22px;
+
+}
+
+
+.place-section:hover {
+
+    transform: translateY(-8px);
+
+}
+
+.place-image {
+
+    overflow: hidden;
+    border-radius: 20px;
+
+}
+
+.place-image img {
+
+    transition: 0.5s;
+
+}
+
+.place-image:hover img {
+
+    transform: scale(1.08);
+
+}
+.about-section{
+    padding: 80px 10% 40px;
+}
+
+.place-section{
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    transition: 0.4s;
+}
+
+.place-section.reverse{
+    flex-direction: row-reverse;
+}
+
+.place-image{
+    flex: 1;
+}
+
+.place-image img{
+    width: 100%;
+    border-radius: 14px;
+    height: 380px;
+    object-fit: cover;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.place-content{
+    flex: 1;
+}
+
+.place-content h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.place-content p{
+    line-height: 1.9;
+    margin-bottom: 18px;
+    color: #555;
+    font-size: 17px;
+}
+
+@media(max-width:768px){
+
+    .place-section{
+        padding: 50px 5%;
+        gap: 30px;
+    }
+
+    .place-image img{
+        height: 250px;
+    }
+
+    .place-content h2{
+        font-size: 28px;
+    }
+
+}

@@ -1,0 +1,137 @@
+.hero {
+
+    height: 100vh;
+
+    background:
+       
+
+        url("sambalpur.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+}
+.hero-overlay {
+
+    width: 85%;
+    height: 85vh;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+
+}
+nav {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 20px;
+
+}
+
+.logo {
+
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 2px;
+
+}
+
+.nav-links {
+
+    display: flex;
+    gap: 30px;
+
+}
+
+.nav-links a {
+
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+
+}
+
+.nav-links a:hover {
+
+    color: #ffd166;
+
+}
+
+.hero-content {
+
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    color: white;
+
+}
+
+.hero-content h1 {
+
+    font-size: 110px;
+    letter-spacing: 8px;
+
+    font-weight: 800;
+
+    text-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+}
+
+.hero-content p {
+
+    font-size: 24px;
+
+    margin: 20px 0;
+
+    font-style: italic;
+
+}
+
+.hero-btn {
+
+    padding: 14px 38px;
+
+    background: #0b5ed7;
+
+    color: white;
+
+    border-radius: 40px;
+
+    transition: 0.4s;
+
+}
+
+.hero-btn:hover {
+
+    transform: translateY(-5px);
+
+    background: #084298;
+
+}
